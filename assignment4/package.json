@@ -1,0 +1,14 @@
+{
+  "name": "assignment4-railway-graphql-api",
+  "version": "1.0.0",
+  "description": "Railway Ticket Booking GraphQL API using Express and express-graphql",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.8.0"
+  }
+}
