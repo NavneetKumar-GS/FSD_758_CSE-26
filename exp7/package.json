@@ -1,0 +1,12 @@
+{
+  "name": "exp7-mongodb-create",
+  "version": "1.0.0",
+  "description": "Create studentDB database with students collection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
