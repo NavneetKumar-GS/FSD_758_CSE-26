@@ -1,0 +1,12 @@
+{
+  "name": "exp8-mongodb-operations",
+  "version": "1.0.0",
+  "description": "Insert, find, update and delete in studentDB.students",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
