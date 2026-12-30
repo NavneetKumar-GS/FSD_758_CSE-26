@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-product-api",
+  "version": "1.0.0",
+  "description": "Product Management REST API using Node.js and Express.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
