@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.0.0"
+  },
+  "description": "REST API using Express and MongoDB",
+  "main": "index.js",
+  "name": "exp9-rest-api",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "version": "1.0.0"
+}
