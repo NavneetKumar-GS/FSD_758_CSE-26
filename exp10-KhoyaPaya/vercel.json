@@ -1,1 +1,11 @@
-{"buildCommand":"cd client && npm install && npm run build","outputDirectory":"client/dist","rewrites":[{"destination":"/api/index.js","source":"/api/(.*)"}]}
+{
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "cd client && npm install && npm run build && rm -rf ../public && cp -r dist ../public",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    }
+  ]
+}
