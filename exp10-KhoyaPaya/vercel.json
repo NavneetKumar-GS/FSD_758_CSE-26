@@ -1,1 +1,1 @@
-{"rewrites":[{"destination":"/api/index.js","source":"/api/(.*)"}]}
+{"buildCommand":"cd client && npm install && npm run build","outputDirectory":"client/dist","rewrites":[{"destination":"/api/index.js","source":"/api/(.*)"}]}

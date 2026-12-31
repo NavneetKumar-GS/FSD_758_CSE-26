@@ -3,5 +3,5 @@ const app = require("./app");
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`KhoyaPaya running at http://localhost:${PORT}`);
+  console.log(`KhoyaPaya server running at http://localhost:${PORT}`);
 });

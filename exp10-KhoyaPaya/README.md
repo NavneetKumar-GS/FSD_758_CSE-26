@@ -1,8 +1,15 @@
-# KhoyaPaya - College Lost and Found Board
+# KhoyaPaya - College Lost and Found Board (MERN Stack)
 
-A simple lost and found notice board for college students. Post what you
-lost, post what you found, search the board, and mark an item as returned
-when it reaches back to its owner.
+A lost and found notice board for college students, built on the MERN
+stack. Post what you lost, post what you found, search the board, and
+mark an item as returned when it reaches back to its owner.
+
+## Tech Stack (MERN)
+
+- **M - MongoDB:** database, accessed through Mongoose (schema + validation)
+- **E - Express:** backend REST API
+- **R - React:** frontend (built with Vite)
+- **N - Node.js:** server runtime
 
 ## Features
 
@@ -12,13 +19,7 @@ when it reaches back to its owner.
 - Filter by Lost / Found and by category
 - Mark an item as "Returned to Owner" (and reopen if needed)
 - Live stats: total posts, lost items, returned items
-
-## Tech Stack
-
-- **Frontend:** HTML, CSS, JavaScript (fetch API)
-- **Backend:** Node.js + Express (REST API)
-- **Data:** In-memory store with sample data (no database setup needed)
-- **Deployment:** Vercel (serverless function)
+- Sample data is added automatically on first run
 
 ## API Endpoints
 
@@ -33,30 +34,59 @@ when it reaches back to its owner.
 
 ## Run Locally
 
-```bash
-npm install
-npm start
-```
+You need MongoDB running locally, or a free MongoDB Atlas cluster.
 
-Then open http://localhost:3000
+1. Create a `.env` file in the project root (copy `.env.example`):
+   ```
+   MONGODB_URI=mongodb://127.0.0.1:27017/khoyapaya
+   PORT=3000
+   ```
+2. Install backend packages and start the server:
+   ```bash
+   npm install
+   npm start
+   ```
+3. In a second terminal, start the React frontend:
+   ```bash
+   cd client
+   npm install
+   npm run dev
+   ```
+4. Open the Vite link shown in the terminal (usually http://localhost:5173).
 
 ## Project Structure
 
 ```
-KhoyaPaya/
-  api/index.js      Vercel serverless entry
-  public/           Frontend (index.html, style.css, script.js)
-  app.js            Express app and all API routes
-  server.js         Local server entry
-  vercel.json       Vercel routing config
-  package.json
+KhoyaPaya-MERN/
+  api/index.js              Vercel serverless entry for the API
+  client/                   React frontend (Vite)
+    src/App.jsx             Main React component
+    src/main.jsx            React entry point
+    src/style.css           Styles
+  server/                   Express backend
+    config/db.js            MongoDB connection (Mongoose)
+    config/seed.js          Sample data on first run
+    models/Item.js          Mongoose schema
+    controllers/            CRUD logic
+    routes/itemRoutes.js    API routes
+    app.js                  Express app
+    server.js               Local server entry
+  vercel.json               Vercel build + routing config
+  package.json              Backend packages
 ```
+
+## Deployment
+
+Deployed on Vercel: the React app is built from `client/`, the Express
+API runs as a serverless function, and data is stored in MongoDB Atlas.
+The Atlas connection string is set as the `MONGODB_URI` environment
+variable on Vercel.
 
 ## Future Improvements
 
-- MongoDB database so posts are stored permanently
 - Login so only the owner can edit or delete their post
 - Photo upload for the item
+- Email notification when a matching item is posted
 
 ## Author
 
